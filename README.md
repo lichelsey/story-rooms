@@ -2,7 +2,9 @@
 
 A no-code Unity template for walk-through mystery stories. Fill in one form with your rooms, clues and answer. The template builds the rooms and runs the story. Play with a mouse and keyboard, or in a VR headset.
 
-![A room with a clue behind blocks](docs/images/bedroom.jpg)
+![Story Rooms: build a mystery that people walk through](docs/images/cover.png)
+
+![Fill in one form and get a story to walk through](docs/images/how-it-works.png)
 
 ## Quick Start
 
@@ -21,6 +23,8 @@ Or choose **Code > Download ZIP** on this page.
 
 To see a finished story, choose **Story Rooms > Open the example**.
 
+![The included example, Which is fake?](docs/images/example-story.png)
+
 ## Features
 
 ### Story Editor
@@ -35,10 +39,14 @@ To see a finished story, choose **Story Rooms > Open the example**.
 - Adjustable clue size, wall color, wall picture and music
 - Five included props: bed, laptop, phone, cup, bottle
 
+![Three ways to hide a clue: behind blocks, on a table, on a wall](docs/images/clue-places.png)
+
 ### Gameplay
 - Pick up, read and throw objects with physics
 - Ending room with one answer button per room
 - Separate text for right and wrong answers
+
+![How it plays: uncover, read, decide](docs/images/how-it-plays.png)
 
 ### Platforms
 - Desktop play with mouse and keyboard
