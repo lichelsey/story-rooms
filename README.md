@@ -156,4 +156,4 @@ If you use Story Rooms in a class, a project or a paper, please cite it. GitHub 
 
 Code: [MIT](LICENSE). Example story: CC BY 4.0. Included Unity and font files keep their own licenses. See [THIRD-PARTY.md](THIRD-PARTY.md).
 
-Created by [Chelsey Li](https://github.com/lichelsey), from her 2024 VR project "Which is fake?".
+Created by Chelsey Li, from her 2024 VR project "Which is fake?".
