@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Story Rooms, please cite it as below."
+title: "Story Rooms: a no-code Unity template for walk-through mystery stories"
+type: software
+authors:
+  - family-names: Li
+    given-names: Chelsey
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/lichelsey/story-rooms"
+keywords:
+  - unity
+  - virtual reality
+  - interactive storytelling
+  - human-computer interaction
