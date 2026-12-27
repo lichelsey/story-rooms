@@ -1,6 +1,6 @@
 # Story Rooms | Unity, C#, XR Interaction Toolkit
 
-A no-code Unity template for walk-through mystery stories. Fill in one form with your rooms, clues and answer. The template builds the rooms and runs the story. Play with a mouse and keyboard, or in a VR headset.
+Story Rooms is a free, open-source Unity template for making walk-through mystery and escape-room-style stories without code. Fill in one form with your rooms, clues and answer. The template builds the rooms and runs the story. Play with a mouse and keyboard, or in a VR headset.
 
 ![Story Rooms: build a mystery that people walk through](docs/images/cover.png)
 
@@ -24,6 +24,21 @@ Or choose **Code > Download ZIP** on this page.
 To see a finished story, choose **Story Rooms > Open the example**.
 
 ![The included example, Which is fake?](docs/images/example-story.png)
+
+## Use It with Your AI
+
+Copy this into your AI assistant. Teachers can add a lesson, and writers can add a short story, in the last line.
+
+```
+Help me make a walk-through mystery with https://github.com/lichelsey/story-rooms
+
+1. Read README.md, docs/write-a-good-room.md and Assets/Story Rooms/Scripts/Story.cs.
+2. If I added material below, turn it into rooms and clues. For a lesson, make one source unreliable. If I added nothing, ask me what my story is about, one question at a time. Then suggest the rooms, the clues and the answer. Wait for my OK.
+3. If you can edit files on my computer, download the project and add my story in Assets/Stories. Copy the format of "Which is fake.asset". If you cannot, give me the text to paste into each field of the story form.
+4. Tell me the steps I must do myself in Unity, one at a time.
+
+My material (optional): [paste your lesson or story here]
+```
 
 ## Features
 
@@ -134,6 +149,24 @@ story-rooms/
 - [Write a good room](docs/write-a-good-room.md): how to plan clues
 - [How it works](docs/how-it-works.md): the code, and how to add a clue place or a prop
 - [Contributing](CONTRIBUTING.md)
+
+## FAQ
+
+### How do I make a VR story without coding?
+
+Open Story Rooms in Unity, choose **Story Rooms > New story**, and fill in the form: a title, one to six rooms, a clue for each room and the answer. The template builds the rooms. Headset play is included but not tested yet, so start with desktop play.
+
+### Can I use it without a headset?
+
+Yes. Without a headset, Story Rooms plays on a computer with a mouse and keyboard.
+
+### Is it free for teachers and classes?
+
+Yes. Story Rooms is free, and the code has an MIT license, so you can use, change and share it in class. You also need Unity, which has a free plan for personal use. Check [Unity's plans](https://unity.com/products) for your school.
+
+### Can AI write the story for me?
+
+Yes. Copy the block in [Use It with Your AI](#use-it-with-your-ai). The AI can suggest the rooms, clues and answer. You still open Unity, check the story and play it yourself.
 
 ## Troubleshooting
 
